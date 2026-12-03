@@ -118,6 +118,12 @@ export default function AboutPage() {
               <Download className="size-4" strokeWidth={2} /> Download resume (PDF)
             </a>
           )}
+          <Link
+            href="/cv/"
+            className="mt-8 ml-3 inline-flex h-11 items-center gap-2 rounded-full border border-line bg-surface px-5 text-sm font-medium transition-opacity hover:opacity-85"
+          >
+            Read the full CV <ArrowRight className="size-4" strokeWidth={2} />
+          </Link>
         </BlurFade>
 
         <Block title="Experience">

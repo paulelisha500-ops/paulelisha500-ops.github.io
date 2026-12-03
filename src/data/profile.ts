@@ -15,6 +15,8 @@ export const profile = {
   siteUrl: "https://paulelisha500-ops.github.io",
   // Drop a PDF into public/ and set this to e.g. "/resume.pdf" to show a Download Resume button.
   resumeUrl: "/media/Elisha-Paul-Resume.pdf" as string | null,
+  // Full CV (long form). The /cv page reads this for its download button and embed.
+  cvUrl: "/media/Elisha-Paul-Rajapandian-CV.pdf" as string | null,
   summary:
     "Junior AI/ML engineer and B.Tech graduate in Computer Science Engineering (Artificial Intelligence and Machine Learning) from VELS University. I build applied AI products end to end: preparing data, training and fine-tuning models, and shipping them as apps people can use.",
   bio: [
@@ -66,7 +68,7 @@ export const socials: { key: SocialKey; label: string; handle: string; href: str
   },
   { key: "github", label: "GitHub", handle: "paulelisha500-ops", href: "https://github.com/paulelisha500-ops" },
   { key: "huggingface", label: "Hugging Face", handle: "Elisha622", href: "https://huggingface.co/Elisha622" },
-  { key: "kaggle", label: "Kaggle", handle: "elishapaul", href: "https://www.kaggle.com/elishapaul" },
+  { key: "kaggle", label: "Kaggle", handle: "elishapaul500", href: "https://www.kaggle.com/elishapaul500" },
   { key: "docker", label: "Docker Hub", handle: "elisha622", href: "https://hub.docker.com/u/elisha622" },
   { key: "instagram", label: "Instagram", handle: "elizha_pl", href: "https://www.instagram.com/elizha_pl/" },
 ];

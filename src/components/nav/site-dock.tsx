@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
-import { Award, GitPullRequestArrow, House, Images, LayoutGrid, type LucideIcon } from "lucide-react";
+import { Award, FileText, GitPullRequestArrow, House, Images, LayoutGrid, type LucideIcon } from "lucide-react";
 import { Dock, DockIcon } from "@/components/magicui/dock";
 import { normalizePath } from "@/components/static-host-urls";
 import { profile } from "@/data/profile";
@@ -16,6 +16,7 @@ type Item = { href: string; label: string; Icon?: LucideIcon };
 const items: Item[] = [
   { href: "/projects/", label: "Projects", Icon: LayoutGrid },
   { href: "/about/", label: "About" },
+  { href: "/cv/", label: "CV", Icon: FileText },
   { href: "/", label: "Home", Icon: House },
   { href: "/certificates/", label: "Certificates", Icon: Award },
   { href: "/shipped/", label: "Shipped", Icon: GitPullRequestArrow },
