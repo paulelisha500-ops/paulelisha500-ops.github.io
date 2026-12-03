@@ -63,8 +63,8 @@ export const socials: { key: SocialKey; label: string; handle: string; href: str
   {
     key: "linkedin",
     label: "LinkedIn",
-    handle: "elisha-paul",
-    href: "https://www.linkedin.com/in/elisha-paul-a9816b36b/",
+    handle: "elisha-paul-aiml",
+    href: "https://www.linkedin.com/in/elisha-paul-aiml/",
   },
   { key: "github", label: "GitHub", handle: "paulelisha500-ops", href: "https://github.com/paulelisha500-ops" },
   { key: "huggingface", label: "Hugging Face", handle: "Elisha622", href: "https://huggingface.co/Elisha622" },
