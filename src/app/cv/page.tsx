@@ -53,12 +53,12 @@ export default function CvPage() {
         <BlurFade className="mt-10 flex flex-wrap gap-3" delay={0.04}>
           {profile.cvUrl && (
             <a href={profile.cvUrl} download className={`${button} bg-fg text-bg`}>
-              <Download className="size-4" strokeWidth={2} /> Download CV (PDF)
+              <Download className="size-4" strokeWidth={2} /> Download CV PDF
             </a>
           )}
           {profile.resumeUrl && (
-            <a href={profile.resumeUrl} download className={`${button} border border-line bg-surface`}>
-              <Download className="size-4" strokeWidth={2} /> Download résumé (1 page)
+            <a href={profile.resumeUrl} download className={`${button} bg-fg text-bg`}>
+              <Download className="size-4" strokeWidth={2} /> Download Resume PDF
             </a>
           )}
         </BlurFade>
